@@ -33,6 +33,11 @@ Install them from Vitool Box, or one by one from each repo's Releases.
 | 📄 [**Leaf Markdown**](https://github.com/VitomDev/Leaf-Markdown) | Opens `.md` files beautifully rendered, like a PDF reader for Markdown |
 | 🖼️ [**Iris Image**](https://github.com/VitomDev/Iris-Image) | Convert images to PNG, JPG, WebP, ICO and more from the Explorer context menu |
 | 🎬 [**Mura Converter**](https://github.com/VitomDev/Mura-Converter) | Download and convert video or audio to MP4, MP3, M4A, Opus or WAV |
+| 📸 [**FlashShot Screen Capture**](https://github.com/VitomDev/FlashShot-Screen-Capture) | Capture a screen region in a keystroke, annotate it with arrows, text and censor boxes, then copy or save |
+| 🔐 [**Obex Password Vault**](https://github.com/VitomDev/Obex-Password-Vault) | Local password manager with Windows Hello, a quick password generator and a recovery code |
+| 🌉 [**Pons WiFi Transfer**](https://github.com/VitomDev/Pons-WiFi-Transfer) | Share files and text between your PC and phone over Wi-Fi — scan a QR code, no app on the phone |
+| 🎧 [**Tono Audio Priority**](https://github.com/VitomDev/Tono-Audio-Priority) | Rank your audio outputs: the first one that's on becomes the default, headsets included |
+| 🔗 [**Lazo Audio Link**](https://github.com/VitomDev/Lazo-Audio-Link) | Hear your PC's sound on your phone over Wi-Fi, live and with low delay — no app on the phone |
 
 ⚡ Native, lightweight and offline-first · 🧰 Managed from [Vitool Box](https://github.com/VitomDev/Vitool-Box) · 📄 MIT licensed
 
