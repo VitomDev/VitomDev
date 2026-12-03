@@ -1,6 +1,8 @@
 # 👋 Hi, I'm Víctor — aka VitomDev
 
-🛠️ I build **small, fast, offline Windows tools** that live in your tray and do one thing well.
+🎮 **Game developer** by trade, tool maker by habit.
+
+🛠️ On GitHub I build **small, fast, offline Windows tools** that live in your tray and do one thing well.
 No accounts, no telemetry, no bloat — just install and go.
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
